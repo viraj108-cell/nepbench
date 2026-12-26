@@ -28,7 +28,7 @@
 
 ```bash
 python scripts/validate.py
-python scripts/stats.py --write
+python scripts/stats.py
 ```
 
 ## Review
